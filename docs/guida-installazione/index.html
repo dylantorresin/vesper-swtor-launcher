@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guida Installazione SWTOR in Italiano | SWTOR Italia</title>
+  <meta name="description" content="Come installare la traduzione italiana di Star Wars: The Old Republic in 4 passi da Microsoft Store con Vesper Launcher su Steam o launcher EA/Broadsword, FAQ e rollback." />
+  <link rel="canonical" href="https://swtoritalia.it/guida-installazione/" />
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/swtor-italia-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="SWTOR Italia" />
+  <meta property="og:title" content="Guida Installazione SWTOR in Italiano — SWTOR Italia" />
+  <meta property="og:description" content="Installazione in 1 clic su Windows 10/11 x64, supporto Steam e EA/Broadsword, verifica SHA-256 e FAQ complete." />
+  <meta property="og:url" content="https://swtoritalia.it/guida-installazione/" />
+  <meta property="og:image" content="https://swtoritalia.it/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guida Installazione SWTOR in Italiano — SWTOR Italia" />
+  <meta name="twitter:description" content="Installa la traduzione italiana di SWTOR in 4 passi su Steam o launcher EA/Broadsword e ripristina l'inglese in 1 clic." />
+  <meta name="twitter:image" content="https://swtoritalia.it/assets/og-banner.jpg" />
+
+  <link rel="stylesheet" href="../styles.css" />
+  <script defer src="../app.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://swtoritalia.it/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guida & FAQ",
+            "item": "https://swtoritalia.it/guida-installazione/"
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "Come installare la traduzione italiana di Star Wars: The Old Republic",
+        "description": "Installazione sicura in 4 passaggi con Vesper Launcher da Microsoft Store (Windows x64, Steam e launcher EA/Broadsword).",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Installa Vesper Launcher da Microsoft Store",
+            "text": "Installa gratuitamente Vesper Launcher dalla pagina ufficiale Microsoft Store (app MSIX firmata, zero installer .exe e zero avvisi SmartScreen)."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Avvia Vesper Launcher e scegli SWTOR",
+            "text": "Apri Vesper Launcher dal menu Start e seleziona SWTOR. Se il gioco è installato in Program Files, avvia con tasto destro → Esegui come amministratore."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Chiudi SWTOR e il launcher",
+            "text": "Assicurati che swtor.exe e launcher.exe siano chiusi completamente."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scegli i moduli e installa in 1 clic",
+            "text": "Seleziona facoltativamente il modulo Video intro di classe (8/8) e clicca Installa Traduzione Italiana."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Funziona sia su Steam sia con il launcher ufficiale EA / Broadsword?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sì. Vesper Launcher rileva automaticamente sia le librerie Steam multi-disco sia l'installazione standalone EA/Broadsword individuando Assets/swtor_en-us_global_1.tor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cosa succede quando esce una patch ufficiale di Broadsword?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'Update Guard integrato rileva automaticamente le modifiche a swtor_en-us_global_1.tor, aggiorna il backup originale e riconcilia in sicurezza tutti i testi invariati in attesa dell'aggiornamento OTA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso tornare al gioco originale in inglese?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sì, in qualsiasi momento con un solo clic su Ripristina file inglesi originali nella scheda SWTOR · Giocatore: vengono ripristinati bit-a-bit sia swtor_en-us_global_1.tor sia gli eventuali filmati Movies/en-us/."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I video intro di classe (8/8) sono obbligatori?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, sono un modulo opzionale (~996 MB) scaricato separatamente solo se lo spunti: puoi installarli o rimuoverli in qualsiasi momento senza ri-scaricare i testi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ho ancora testi con codici loc: dopo aver provato v2.0.0 o v2.0.1: come risolvo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Esegui una sola volta la verifica integrità file su Steam (o Ripara sul launcher EA/Broadsword) per riavere l'archivio originale pulito, poi riapri Vesper Launcher v2.0.3+ e premi Installa Traduzione Italiana."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I comandi chat / e gli emote restano in inglese?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sì. Tutti gli 829 comandi slash / ed emote restano al 100% in inglese grazie a command_guard."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img class="brand-logo" src="../assets/swtor-italia-logo.png" alt="Logo SWTOR Italia" width="44" height="44" />
+        <span class="brand-text">
+          <span class="brand-title">SWTOR Italia</span>
+          <span class="brand-subtitle">Traduzione &amp; Community</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a class="nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a class="nav-link" href="../glossario-swtor/">Glossario</a>
+        <a class="nav-link" href="../comandi-chat/">Comandi /</a>
+        <a class="nav-link is-active" href="./" aria-current="page">Guida &amp; FAQ</a>
+        <a class="nav-link" href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-glass btn-sm header-desktop-cta" href="https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest" target="_blank" rel="noopener noreferrer">Release</a>
+        <a id="header-download-btn" class="btn btn-primary btn-sm" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Scarica</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri menu di navigazione">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <nav aria-label="Menu mobile">
+          <a class="mobile-nav-link" href="../">Home &amp; Download</a>
+          <a class="mobile-nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+          <a class="mobile-nav-link" href="../glossario-swtor/">Glossario v1.12</a>
+          <a class="mobile-nav-link" href="../comandi-chat/">Comandi Chat /</a>
+          <a class="mobile-nav-link" href="./">Guida &amp; FAQ</a>
+          <a class="mobile-nav-link" href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+        </nav>
+        <div class="mobile-nav-ctas">
+          <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+          <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest" target="_blank" rel="noopener noreferrer">Release &amp; SHA-256</a>
+        </div>
+      </div>
+    </div>
+    <div class="tricolour-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Percorso pagina">
+          <a href="../">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Guida Installazione &amp; FAQ</span>
+        </nav>
+        <h1>Guida Installazione, Sicurezza &amp; FAQ</h1>
+        <p class="page-hero-lead">
+          Tutto l'occorrente per installare <strong>Vesper Launcher</strong> dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> su Windows 10 e Windows 11 (64-bit) sia con Steam sia con il launcher ufficiale EA / Broadsword, verificare gli hash SHA-256 e ripristinare l'inglese quando vuoi.
+        </p>
+      </div>
+    </section>
+
+    <section id="installazione" class="section" aria-labelledby="installazione-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pronto in 2 Minuti</p>
+          <h2 id="installazione-title">Installazione guidata in 4 passi</h2>
+          <p class="section-sub">Nessun installer <span class="mono">.exe</span> e nessun file da copiare a mano: Vesper Launcher individua automaticamente l'installazione di SWTOR.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-step">
+            <span class="step-medallion" aria-hidden="true">01</span>
+            <h3>Installa da Store</h3>
+            <p>Installa <strong>Vesper Launcher</strong> dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> (app MSIX firmata, zero SmartScreen e aggiornamenti gestiti da Windows).</p>
+          </li>
+
+          <li class="timeline-step">
+            <span class="step-medallion" aria-hidden="true">02</span>
+            <h3>Apri e scegli SWTOR</h3>
+            <p>Avvia <strong>Vesper Launcher</strong> dal menu Start e premi la card <strong>SWTOR</strong>. Con il gioco in <span class="mono">Program Files</span>, usa <strong>tasto destro → Esegui come amministratore</strong>.</p>
+          </li>
+
+          <li class="timeline-step">
+            <span class="step-medallion" aria-hidden="true">03</span>
+            <h3>Chiudi gioco e launcher</h3>
+            <p>Chiudi completamente <span class="mono">swtor.exe</span> e <span class="mono">launcher.exe</span> per evitare blocchi in scrittura su <span class="mono">swtor_en-us_global_1.tor</span>.</p>
+          </li>
+
+          <li class="timeline-step">
+            <span class="step-medallion" aria-hidden="true">04</span>
+            <h3>Installa in 1 clic</h3>
+            <p>Spunta se desideri il modulo opzionale <strong>Video intro di classe</strong> (<span class="mono">8/8</span>) e clicca <strong>Installa Traduzione Italiana</strong>.</p>
+          </li>
+        </ol>
+
+        <div class="safety-duo">
+          <div class="safety-box">
+            <h3>App firmata Microsoft Store &amp; Verifica SHA-256</h3>
+            <p>
+              <strong>Vesper Launcher</strong> è distribuito esclusivamente come pacchetto MSIX firmato su <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>. Ogni pacchetto testi e modulo scaricato da GitHub Releases è inoltre verificato tramite <span class="mono">SHA256SUMS.txt</span>:
+            </p>
+            <pre class="code-block">Get-FileHash .\texts_it_8.0_r2.db.zst -Algorithm SHA256</pre>
+          </div>
+          <div class="safety-box safety-box-ok">
+            <h3>Ripristino inglese bit-a-bit &amp; Update Guard</h3>
+            <p>
+              Prima di ogni modifica vengono salvati il backup binario originale <span class="mono">en_original.tor.bak</span> e i filmati EN originali in <span class="mono">movies_en_backup/</span>. Nella scheda <strong>Giocatore</strong> puoi premere <strong>Ripristina file inglesi originali</strong> in qualsiasi momento per tornare istantaneamente al client originale.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Chiarimenti Utili</p>
+          <h2 id="faq-title">Domande frequenti (FAQ)</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Funziona sia con Steam sia con il launcher ufficiale EA / Broadsword?</summary>
+            <div class="faq-answer">
+              <p>Sì. <strong>Vesper Launcher</strong> rileva automaticamente sia le librerie Steam multi-disco (<span class="mono">libraryfolders.vdf</span>) sia le installazioni standalone EA/Broadsword cercando <span class="mono">Assets/swtor_en-us_global_1.tor</span>. Se hai un percorso personalizzato puoi sceglierlo manualmente con <strong>Cambia…</strong>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Cosa succede quando esce una nuova patch ufficiale di Broadsword?</summary>
+            <div class="faq-answer">
+              <p>L'<strong>Update Guard</strong> integrato confronta l'impronta di <span class="mono">swtor_en-us_global_1.tor</span>: se il client è stato aggiornato, aggiorna automaticamente il backup originale e applica comunque tutti i testi invariati senza danneggiare il gioco. Le sole stringhe nuove restano in inglese finché non pubblichiamo il successivo aggiornamento OTA.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso tornare al gioco originale in inglese?</summary>
+            <div class="faq-answer">
+              <p>Sì, in qualsiasi momento con un solo clic su <strong>Ripristina file inglesi originali</strong> nella scheda <strong>SWTOR · Giocatore</strong>: l'archivio <span class="mono">.tor</span> e gli eventuali filmati in <span class="mono">Movies/en-us/</span> vengono ripristinati bit-a-bit dai backup locali.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Compare «Accesso negato (os error 5)» in <span class="mono">Program Files</span>: come risolvo?</summary>
+            <div class="faq-answer">
+              <p>Chiudi <strong>Vesper Launcher</strong> e riaprilo dal menu Start con <strong>tasto destro → Esegui come amministratore</strong>. Verifica anche che <span class="mono">swtor.exe</span> e <span class="mono">launcher.exe</span> siano chiusi e che il file <span class="mono">.tor</span> non sia bloccato da antivirus o sola lettura.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>I video intro di classe (<span class="mono">8/8</span>) sono obbligatori? Quanto spazio occupano?</summary>
+            <div class="faq-answer">
+              <p>No, sono del tutto opzionali (~996 MB di download compresso, salvati in <span class="mono">Movies/en-us/</span>). Il motore li gestisce in modo indipendente dai testi: quando aggiorni i testi da <span class="mono">r2</span> a <span class="mono">r3</span>, i video già installati non vengono ri-scaricati.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>I comandi chat <span class="mono">/</span> e gli emote restano in inglese?</summary>
+            <div class="faq-answer">
+              <p>Sì. Tutti gli <strong>829 comandi slash <span class="mono">/</span></strong> ed emote restano rigorosamente in inglese grazie a <span class="mono">command_guard</span>. Puoi cercare i principali nella pagina <a href="../comandi-chat/">Comandi Chat /</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Avevo provato una vecchia versione <span class="mono">v2.0.0</span> / <span class="mono">v2.0.1</span> e vedevo codici <span class="mono">loc:</span>: cosa devo fare?</summary>
+            <div class="faq-answer">
+              <p>Da <strong>v2.0.2+</strong> il motore riscrive <span class="mono">.tor</span> in modalità <em>append-only</em> con backup binario originale, risolvendo definitivamente il problema. Se arrivi da una build precedente priva di backup, esegui una sola volta la verifica integrità file su Steam (o <em>Ripara</em> dal launcher EA/Broadsword), poi premi <strong>Installa Traduzione Italiana</strong> su Vesper Launcher.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Serve un account per installare la traduzione?</summary>
+            <div class="faq-answer">
+              <p>No. Per giocare in italiano basta aprire la scheda <strong>Giocatore</strong> e avviare l'installazione. La scheda <strong>Traduttori</strong> è riservata esclusivamente ai collaboratori autorizzati dello staff.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Segnalazioni e supporto">
+      <div class="container">
+        <div class="community-banner">
+          <div class="community-intro">
+            <img class="mascot-img-lg" src="../assets/vesper-mascot.png" alt="Mascotte Vesper Launcher" width="64" height="64" loading="lazy" />
+            <div>
+              <h2>Serve assistenza con l'installazione?</h2>
+              <p>Apri una segnalazione su GitHub Issues indicando il messaggio d'errore e se usi Steam o il launcher EA/Broadsword.</p>
+            </div>
+          </div>
+
+          <div class="community-ctas">
+            <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-swtor-launcher/issues" target="_blank" rel="noopener noreferrer">Segnala un problema</a>
+            <a class="btn btn-paypal" href="https://paypal.me/DylanTorresin" target="_blank" rel="noopener noreferrer">Supporta su PayPal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">SWTOR Italia · Progetto fan-made gratuito e non affiliato a Broadsword Online Games, Electronic Arts o Lucasfilm Ltd.</p>
+      <div class="footer-links">
+        <a href="./">Guida &amp; FAQ</a>
+        <a href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a href="../glossario-swtor/">Glossario v1.12</a>
+        <a href="../comandi-chat/">Comandi /</a>
+        <a href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+        <a href="https://github.com/dylantorresin/vesper-swtor-launcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/dylantorresin/vesper-swtor-launcher/issues" target="_blank" rel="noopener noreferrer">Segnala un problema</a>
+        <a href="https://github.com/dylantorresin/vesper-swtor-launcher" target="_blank" rel="noopener noreferrer">Repository Pubblico</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
