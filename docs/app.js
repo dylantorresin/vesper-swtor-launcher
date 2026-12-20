@@ -206,7 +206,7 @@
       })(copyBtns[c]);
     }
 
-    // 6. Interactive Glossario SWTOR v1.12 search, category filter & progressive reveal
+    // 6. Interactive Glossario SWTOR v1.18 search, category filter & progressive reveal
     var glossaryGrid = document.getElementById("glossary-grid");
     var glossaryFilters = document.getElementById("glossary-filters");
     var glossarySearch = document.getElementById("glossary-search");
