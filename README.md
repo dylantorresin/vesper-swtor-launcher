@@ -2,9 +2,10 @@
 
 Repository pubblico **release-only** per la distribuzione OTA della traduzione italiana clean-room di *Star Wars: The Old Republic* (**SWTOR**) tramite **Vesper Launcher** (`Windows x64`).
 
-## Release attiva: `texts-8.0-r2` (**Update `8.0`**)
+## Release attiva: `texts-8.0-r6` (**Update `8.0` — Dual-Slot `M+F`**)
 
-- **Copertura testi**: **`743.051 / 773.377`** contesti localizzati su `6.019` archivi `.stb` (**`0` `pending`** su tutto il client `8.0`, glossario canonico `v1.4` con `689` voci, allineamento maiuscole EN↔IT, registro `tu/voi` / `Zero Lei` e bonifica completa del registro combattimento).
+- **Copertura testi**: **`743.099 / 773.377`** contesti base `M` + **`18.729`** slot femminili `F` (`0x46`/`0x51`, totale **`792.106`** righe, inclusi **`3.582`** slot UI `0x0146`) su `6.019` archivi `.stb` (**`0` `pending`**, glossario canonico `v1.25` con **`727`** voci e **`30`** blocchi anti-regressione, allineamento maiuscole EN↔IT, **`Holocron`** canonico invariabile e maiuscolo, audit integrale ruota dialoghi `0x50` con `5.088` fix e bonifica mob/specie `405 + 2` fix).
+- **Pacchetto unico `M+F`**: `texts_it_8.0_r6.db.zst` (`20.944.980` byte, `~20,9 MB`, retrocompatibile con `Vesper Launcher v2.0.2+`; selettore esplicito **Maschile / Femminile** in **`v2.0.6+`**).
 - **Modulo opzionale *Video intro di classe* (`v1`)**: **`8/8`** filmati introduttivi in italiano (`Bink`, `Movies/en-us/`), installabili opzionalmente con backup automatico degli originali EN e ripristino in 1 clic *(richiede **Vesper Launcher `v2.0.3+`**)*.
 
 ## Come installare in 1 clic
@@ -15,7 +16,7 @@ Repository pubblico **release-only** per la distribuzione OTA della traduzione i
 
 ## Link e Community
 
-- **Pacchetti e note di rilascio**: [Releases (`texts-8.0-r2`)](https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest)
+- **Pacchetti e note di rilascio**: [Releases (`texts-8.0-r6`)](https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest)
 - **Discord Community**: https://discord.gg/KpAYHHsrzV
 - **Supporta il progetto (PayPal, facoltativo)**: https://paypal.me/DylanTorresin
 

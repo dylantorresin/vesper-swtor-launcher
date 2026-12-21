@@ -206,7 +206,7 @@
       })(copyBtns[c]);
     }
 
-    // 6. Interactive Glossario SWTOR v1.20 search, category filter & progressive reveal
+    // 6. Interactive Glossario SWTOR v1.25 search, category filter & progressive reveal
     var glossaryGrid = document.getElementById("glossary-grid");
     var glossaryFilters = document.getElementById("glossary-filters");
     var glossarySearch = document.getElementById("glossary-search");
@@ -467,7 +467,7 @@
           var textsMatch = /^texts-(\d+\.\d+(?:\.\d+)?)-r(\d+)$/.exec(tag);
           if (textsMatch) {
             badge.textContent =
-              "Vesper Launcher v2.0.4 · Testi " +
+              "Vesper Launcher v2.0.5 · Testi " +
               textsMatch[1] +
               " r" +
               textsMatch[2] +
