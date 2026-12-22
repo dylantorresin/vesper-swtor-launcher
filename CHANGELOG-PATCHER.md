@@ -9,6 +9,27 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
+### `v2.1.0` *(22 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Accesso libero a tutte le aree**: ora puoi aprire sia **Giocatore** sia **Area Traduttori** per *LOTRO* e *SWTOR* anche su un PC dove il gioco non è installato. Le card mantengono lo stato *Non installato* e i tasti per individuare manualmente o rieseguire la scansione della cartella, mentre i pulsanti di installazione restano protetti finché non selezioni il percorso di gioco.
+- **Nuova ricerca a 3 modalità nell'Area Traduttori**: il vecchio filtro *Esatta (Aa)* è stato sostituito dal selettore **`Contiene` · `Esatta (Aa) ovunque` · `Solo esatta (Aa)`**, attivo sia in ricerca sia nell'esportazione JSON (in parità tra LOTRO e SWTOR), per trovare parole esatte anche dentro frasi lunghe senza falsi positivi.
+- **Esportazione JSON del solo contesto**: nuovo pulsante **`Esporta contesto JSON`** nel pannello Contesto (e nel menu **`JSON ▾`**) per scaricare un singolo dialogo o file nell'ordine esatto di lettura e reimportarlo come bozze con controllo duplicati e conflitti.
+- **Area Traduttori drasticamente più veloce (LOTRO + SWTOR)**: eliminati i caricamenti doppi all'avvio del launcher e potenziati i server **Vesper Translate Hub** (categorie grandi fino a `10×` più rapide e maggiore fluidità in multi-login).
+- **Nuova finestra `Crediti` nel footer**: sezione dedicata al team (**Vesper Projects™** e collaborazione **Language Pack Italia**) con spazio predisposto per *Parlano di Noi*.
+- **Schermata di caricamento SWTOR `v2` (OTA)**: nuova versione di *Maestri della Forza* con loghi **SWTOR Italia**, **Vesper Projects™** e **Language Pack Italia** subito scaricabile via aggiornamento moduli.
+
+### `v2.0.7` *(21 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Nuovo modulo opzionale *Schermata di caricamento* per *Star Wars: The Old Republic* (`8.0`)**: aggiunta nella scheda **SWTOR → Traduzione Italiana** la scelta dedicata per installare o rimuovere la schermata iniziale localizzata **«Maestri della Forza»** con logo **SWTOR Italia** (`swtor/retailclient/LoadingScreens/LoadingScreen.jpg`, ~552 KB su `assets-v1`).
+- **Backup EN automatico & rilevamento sovrascritture**: `Vesper Launcher` salva automaticamente l'originale inglese, rileva via SHA-256 se Steam o una patch di Broadsword sovrascrivono `LoadingScreen.jpg` proponendo il riallineamento in 1 clic, e ripristina la schermata originale insieme ai file del gioco.
+
+### `v2.0.6` *(20 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Nuovo selettore *Genere personaggio* (`Maschile / Femminile`) per *Star Wars: The Old Republic***: aggiunta la scelta esplicita **Maschile / Femminile** nella scheda **SWTOR → Traduzione Italiana** (con popup di conferma prima di installare o aggiornare), così dialoghi e scelte in gioco risultano davvero accordati al genere del tuo PG usando lo stesso unico pacchetto OTA **`texts-8.0-r5+`**.
+- **Cambio `Maschile ↔ Femminile` in 1 clic**: passare da un genere all'altro aggiorna automaticamente il gioco dal backup locale senza dover prima ripristinare i file inglesi.
+
+### `v2.0.5` *(20 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Supporto nativo dual-slot M/F (`0x46`/`0x51`) per *Star Wars: The Old Republic* (`texts-8.0-r5`+)**: da **`v2.0.5`**, un unico pacchetto traduzione SWTOR include sia il canale maschile sia il canale femminile nativo del gioco — `Vesper Launcher` inserisce e aggiorna automaticamente gli slot femminili `0x46`/`0x51` e li rimuove in modo pulito durante il ripristino inglese.
+- **Collegamento ufficiale `swtoritalia.it`**: aggiunti il pulsante **`swtoritalia.it`** sulla card Home di SWTOR e il link nel footer delle viste SWTOR.
+- **Intervalli di lunghezza nel filtro Hub SWTOR**: aggiunti i range reali di caratteri (`1–15`, `16–60`, `61–199`, `200–599`, `600+ car.`) nel menu a tendina SWTOR.
+
 ### `v2.0.4` *(20 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
 - **Vesper Translate Hub — ricerca `Solo IT`, import JSON e file grandi**: nuovo menu **`EN + IT` / `Solo IT` / `Solo EN`** nella ricerca e nell'esportazione JSON (portata fino a `25.000` righe), nuovo pulsante **`Importa JSON`** per revisori con anteprima e conferma delle bozze, e caricamento centrato del contesto anche sui file più grandi (`.stb` oltre `2.000` righe).
 - **Glossario e stabilità sessioni migliorati**: pieno supporto alla freccia `->` nelle note contestuali LOTRO, consultazione in sola lettura dei termini vietati SWTOR con avviso Title Case, preservazione delle credenziali salvate (**Ricordami**) alla scadenza automatica della sessione, validazione live della variante femminile (`text_it_f`) e protezione da errori HTML temporanei o test bozze a `0` righe.
