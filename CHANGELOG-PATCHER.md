@@ -9,7 +9,13 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
-### `v2.2.0` *(23 dicembre 2026 — aggiornamento in arrivo su Microsoft Store; distribuzione esclusiva MSIX)*
+### `v2.2.1` *(24 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Fix aggiornamento SWTOR dopo patch Steam**: risolto un problema che poteva disallineare il backup inglese locale (`en_original.tor.bak`) dopo un update ufficiale di *Star Wars: The Old Republic* seguito da un ripristino inglese; ora il backup si riallinea automaticamente e, in caso di file corrotti o fuori sincrono, appare un avviso chiaro con i passi da seguire su Steam/EA.
+- **Log diagnostico locale (100% offline)**: aggiunto un registro locale rotativo (max 2 MB, zero invio automatico di dati e credenziali oscurate) con i nuovi pulsanti **`Apri cartella log`** / **`Esporta log…`** in *Impostazioni* e **`Esporta log`** nel footer per allegarlo facilmente alle segnalazioni.
+- **Cursori tematici migliorati e 4 armi iconiche LOTRO**: corretto il bug che faceva sparire o non applicava il cursore personalizzato in alcune schermate (ora persistente ovunque, inclusa l'Area Traduttori, con anteprima icone e cambio automatico per gioco) e introdotte 4 nuove icone ben distinte per LOTRO (*Spada di Aragorn*, *Lama di Legolas*, *Ascia di Gimli* e *Bastone di Gandalf*).
+- **Rinomina `Crediti` → `Riconoscimenti`**: aggiornata la voce nel footer e il titolo della finestra informativa per evitare confusione con la valuta di gioco di SWTOR.
+
+### `v2.2.0` *(23 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
 - **Area Traduttori più rapida e Glossario affidabile**: abilitati pooling delle connessioni e compressione gzip, render progressivo all'apertura dell'Hub e risolto il blocco di caricamento infinito del Glossario (ora con cache per gioco e tasto *Riprova*).
 - **Rilevamento automatico potenziato & selezione cartella guidata**: scansione di tutti i dischi fissi/rimovibili montati e delle chiavi EA App/Broadsword/Steam; il selettore manuale ora accetta direttamente la cartella principale del gioco (con istruzioni chiare se sbagli cartella).
 - **Ottimizzazione spazio su disco**: eliminazione automatica degli archivi di download dei video (~1 GB) dopo l'installazione verificata su LOTRO e SWTOR, più opzione dedicata nelle Impostazioni per saltare il backup dei video originali EN su SWTOR (risparmiando un altro ~1 GB; ripristinabili da Steam/EA).
