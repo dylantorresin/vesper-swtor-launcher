@@ -9,6 +9,16 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
+### `v2.2.3` *(26 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Fix rilevamento launcher EA/Broadsword di SWTOR**: risolto il problema che impediva la comparsa dell'avviso e dei 3 passi dedicati su alcune installazioni standalone EA/Broadsword (dovuto alla DLL condivisa `steam_api64.dll` presente anche nel client EA).
+- **Istruzioni più chiare, aggiornamenti traduzione e cambio genere M/F**: specificato chiaramente che il Passo 1 si fa una volta sola (o quando esce una nuova revisione della traduzione, cambi genere **Maschile / Femminile** o modifichi i moduli opzionali), mentre i Passi 2 e 3 vanno ripetuti a ogni partita (~1 secondo, zero riscaricamenti); aggiunti avvisi dedicati per cambio genere e contenuti opzionali.
+- **Visibilità e selettore manuale**: aggiunta la modalità rilevata in *Statistiche per nerd* e il selettore manuale `Auto / Steam / EA / Broadsword (Standalone)` in *Opzioni avanzate*.
+
+### `v2.2.2` *(26 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Modalità dedicata per il launcher standalone EA/Broadsword di SWTOR (`SSN`/`BitRaider`)**: rilevamento automatico delle installazioni non-Steam con **guida pop-up dedicata** e flusso in 3 passi (*Prepara i file italiani* → *Apri launcher SWTOR in inglese* → *Attiva Italiano ora* a pulsante **PLAY** acceso), evitando il download di ~3 GB al login.
+- **Scelta rapida primo avvio & auto-ripristino facoltativo**: sulle installazioni standalone EA/Broadsword nuove partono selezionati solo i testi di gioco; puoi chiudere Vesper subito dopo aver premuto **PLAY**, oppure lasciarlo ridotto a icona per rimettere automaticamente i file inglesi alla chiusura di SWTOR.
+- **Note di rilascio più leggibili**: elenco puntato compatto in primo piano con tendina richiudibile *Mostra dettagli completi* per gli aggiornamenti tecnici estesi (LOTRO e SWTOR).
+
 ### `v2.2.1` *(24 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
 - **Fix aggiornamento SWTOR dopo patch Steam**: risolto un problema che poteva disallineare il backup inglese locale (`en_original.tor.bak`) dopo un update ufficiale di *Star Wars: The Old Republic* seguito da un ripristino inglese; ora il backup si riallinea automaticamente e, in caso di file corrotti o fuori sincrono, appare un avviso chiaro con i passi da seguire su Steam/EA.
 - **Log diagnostico locale (100% offline)**: aggiunto un registro locale rotativo (max 2 MB, zero invio automatico di dati e credenziali oscurate) con i nuovi pulsanti **`Apri cartella log`** / **`Esporta log…`** in *Impostazioni* e **`Esporta log`** nel footer per allegarlo facilmente alle segnalazioni.
