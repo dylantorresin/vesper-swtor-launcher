@@ -9,6 +9,11 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
+### `v2.3.0` *(29 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Nuova schermata di avvio animata «Hero Cruise»**: finestra floating dedicata con Vesper nello spazio davanti alla Luna, tipografia `Exo 2`, 4 frasi divertenti casuali ad ogni avvio sincronizzate con il caricamento reale dell'app e pieno supporto *Movimento ridotto*.
+- **Fix installazione Mappe LOTRO su archivi frammentati**: risolto l'errore `Payload troncato ... letti 496 byte` durante l'applicazione o il backup delle mappe regionali sui client LOTRO aggiornati nel tempo con file `.dat` frammentati.
+- **Aggiornamento `Riconoscimenti`**: aggiornata la dicitura del team nella finestra `Riconoscimenti` (`Owner, Sviluppatore & Traduzione · Vesper Projects™`).
+
 ### `v2.2.3` *(26 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
 - **Fix rilevamento launcher EA/Broadsword di SWTOR**: risolto il problema che impediva la comparsa dell'avviso e dei 3 passi dedicati su alcune installazioni standalone EA/Broadsword (dovuto alla DLL condivisa `steam_api64.dll` presente anche nel client EA).
 - **Istruzioni più chiare, aggiornamenti traduzione e cambio genere M/F**: specificato chiaramente che il Passo 1 si fa una volta sola (o quando esce una nuova revisione della traduzione, cambi genere **Maschile / Femminile** o modifichi i moduli opzionali), mentre i Passi 2 e 3 vanno ripetuti a ogni partita (~1 secondo, zero riscaricamenti); aggiunti avvisi dedicati per cambio genere e contenuti opzionali.
