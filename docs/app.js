@@ -33,12 +33,12 @@
       });
     }
 
-    // 2. Patcher interactive module size calculator (SWTOR: base texts + optional 8/8 intro videos)
+    // 2. Patcher interactive module size calculator (SWTOR: base texts + optional modules)
     var modInputs = document.querySelectorAll(".js-mod-toggle");
     var summaryEl = document.getElementById("mockup-summary");
     var updateMockupSummary = function () {
       if (!summaryEl) return;
-      var totalMb = 25.5;
+      var totalMb = 23.0;
       var count = 1;
       for (var j = 0; j < modInputs.length; j += 1) {
         var cb = modInputs[j];
@@ -206,7 +206,7 @@
       })(copyBtns[c]);
     }
 
-    // 6. Interactive Glossario SWTOR v1.25 search, category filter & progressive reveal
+    // 6. Interactive Glossario SWTOR v1.45 search, category filter & progressive reveal
     var glossaryGrid = document.getElementById("glossary-grid");
     var glossaryFilters = document.getElementById("glossary-filters");
     var glossarySearch = document.getElementById("glossary-search");
@@ -464,16 +464,16 @@
           var tag = typeof rel.tag_name === "string" ? rel.tag_name.trim() : "";
           var badge = document.getElementById("live-version-badge");
           if (!tag || !badge) return;
-          var textsMatch = /^texts-(\d+\.\d+(?:\.\d+)?)-r(\d+)$/.exec(tag);
+          var textsMatch = /^texts-([0-9]+\.[0-9]+(?:\.[0-9]+)?[a-z]?)-r(\d+)$/i.exec(tag);
           if (textsMatch) {
             badge.textContent =
-              "Vesper Launcher v2.2.1 · Testi " +
+              "Vesper Launcher v2.3.0 · Testi " +
               textsMatch[1] +
               " r" +
               textsMatch[2] +
               " · Microsoft Store";
           } else if (/^v\d+\.\d+\.\d+$/.test(tag)) {
-            badge.textContent = "Vesper Launcher " + tag + " · Testi 8.0 r2 · Microsoft Store";
+            badge.textContent = "Vesper Launcher " + tag + " · Testi 8.0c r7 · Microsoft Store";
           }
         })
         .catch(function () {});

@@ -2,11 +2,12 @@
 
 Repository pubblico **release-only** per la distribuzione OTA della traduzione italiana clean-room di *Star Wars: The Old Republic* (**SWTOR**) tramite **Vesper Launcher** (`Windows x64`).
 
-## Release attiva: `texts-8.0-r6` (**Update `8.0` — Dual-Slot `M+F`**)
+## Release attiva: `texts-8.0c-r7` (**Update `8.0c` — Dual-Slot `M+F`**)
 
-- **Copertura testi**: **`743.099 / 773.377`** contesti base `M` + **`18.729`** slot femminili `F` (`0x46`/`0x51`, totale **`792.106`** righe, inclusi **`3.582`** slot UI `0x0146`) su `6.019` archivi `.stb` (**`0` `pending`**, glossario canonico `v1.25` con **`727`** voci e **`30`** blocchi anti-regressione, allineamento maiuscole EN↔IT, **`Holocron`** canonico invariabile e maiuscolo, audit integrale ruota dialoghi `0x50` con `5.088` fix e bonifica mob/specie `405 + 2` fix).
-- **Pacchetto unico `M+F`**: `texts_it_8.0_r6.db.zst` (`20.944.980` byte, `~20,9 MB`, retrocompatibile con `Vesper Launcher v2.0.2+`; selettore esplicito **Maschile / Femminile** in **`v2.0.6+`**).
+- **Copertura testi**: **`742.808 / 773.376`** contesti base `M` + **`28.673`** slot femminili `F` (`0x46`/`0x51`) su `6.019` archivi `.stb` (**`0` `pending`**, glossario canonico **`v1.45`** con **`756`** voci — `552` tradotte + `204` nomi invariati — e **`32`** blocchi anti-regressione, allineamento maiuscole EN↔IT, **`Partner`**, **`Devastatore / Devastatrice`**, **`Servizi Segreti Imperiali`**, **`Camminatore`**, **`Squadra del Caos`**, **`Caccia Stellare Galattico`**).
+- **Pacchetto unico `M+F`**: `texts_it_8.0c_r7.db.zst` (`24.153.417` byte, `~23,0 MB`, retrocompatibile con `Vesper Launcher v2.0.6+`, consigliato **`v2.3.0`** con selettore esplicito **Maschile / Femminile**).
 - **Modulo opzionale *Video intro di classe* (`v1`)**: **`8/8`** filmati introduttivi in italiano (`Bink`, `Movies/en-us/`), installabili opzionalmente con backup automatico degli originali EN e ripristino in 1 clic *(richiede **Vesper Launcher `v2.0.3+`**)*.
+- **Modulo opzionale *Schermata di caricamento* (`v3`)**: **`1/1`** schermata principale SWTOR `8.0` in italiano (`LoadingScreen.jpg`), installabile opzionalmente con backup automatico e ripristino in 1 clic *(richiede **Vesper Launcher `v2.0.7+`**)*.
 
 ## Come installare in 1 clic
 
@@ -16,7 +17,10 @@ Repository pubblico **release-only** per la distribuzione OTA della traduzione i
 
 ## Link e Community
 
-- **Pacchetti e note di rilascio**: [Releases (`texts-8.0-r6`)](https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest)
+- **Portale web & Glossario `v1.45`**: https://swtoritalia.it/
+- **Pacchetti e note di rilascio**: [Releases (`texts-8.0c-r7`)](https://github.com/dylantorresin/vesper-swtor-launcher/releases/latest)
+- **Changelog Traduzione**: [`CHANGELOG-TRADUZIONE.md`](CHANGELOG-TRADUZIONE.md)
+- **Changelog Launcher**: [`CHANGELOG-PATCHER.md`](CHANGELOG-PATCHER.md)
 - **Discord Community**: https://discord.gg/KpAYHHsrzV
 - **Supporta il progetto (PayPal, facoltativo)**: https://paypal.me/DylanTorresin
 
