@@ -478,5 +478,97 @@
         })
         .catch(function () {});
     }
+
+    // 8. Shared KPI / Stats count-up animations
+    var reducedMotion =
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    var formatItalianNumber = function (val, decimals) {
+      if (decimals > 0) {
+        var parts = val.toFixed(decimals).split(".");
+        parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        return parts.join(",");
+      }
+      return String(Math.round(val)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    };
+
+    var counterEls = document.querySelectorAll("[data-count-to]");
+    if (counterEls.length) {
+      var animateCounter = function (el, delayMs) {
+        if (el.getAttribute("data-counted") === "1") return;
+        el.setAttribute("data-counted", "1");
+        var target = Number(el.getAttribute("data-count-to") || "0");
+        var decimals = Math.max(0, parseInt(el.getAttribute("data-count-decimals") || "0", 10) || 0);
+        var suffix = el.getAttribute("data-count-suffix") || "";
+        if (!isFinite(target)) return;
+        if (reducedMotion || typeof window.requestAnimationFrame !== "function") {
+          el.textContent = formatItalianNumber(target, decimals) + suffix;
+          return;
+        }
+        var duration = 1150;
+        var wait = Math.max(0, delayMs || 0);
+        var startTs = null;
+        el.classList.add("is-counting");
+        var step = function (ts) {
+          if (startTs === null) startTs = ts + wait;
+          var elapsed = ts - startTs;
+          if (elapsed < 0) {
+            el.textContent = formatItalianNumber(0, decimals) + suffix;
+            window.requestAnimationFrame(step);
+            return;
+          }
+          var progress = Math.min(elapsed / duration, 1);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = formatItalianNumber(target * eased, decimals) + suffix;
+          if (progress < 1) {
+            window.requestAnimationFrame(step);
+          } else {
+            el.textContent = formatItalianNumber(target, decimals) + suffix;
+            el.classList.remove("is-counting");
+          }
+        };
+        window.requestAnimationFrame(step);
+      };
+
+      var counterDelays = [];
+      for (var cIdx = 0; cIdx < counterEls.length; cIdx += 1) {
+        var cEl = counterEls[cIdx];
+        var cGroup = cEl.closest ? cEl.closest(".stats-grid") : null;
+        var cGroupEls = cGroup ? cGroup.querySelectorAll("[data-count-to]") : counterEls;
+        var posInGroup = cIdx;
+        for (var gIdx = 0; gIdx < cGroupEls.length; gIdx += 1) {
+          if (cGroupEls[gIdx] === cEl) {
+            posInGroup = gIdx;
+            break;
+          }
+        }
+        counterDelays.push((posInGroup % 4) * 90);
+      }
+
+      if (!reducedMotion && "IntersectionObserver" in window) {
+        var counterObserver = new IntersectionObserver(
+          function (entries, obs) {
+            for (var i = 0; i < entries.length; i += 1) {
+              if (entries[i].isIntersecting) {
+                var targetEl = entries[i].target;
+                var delayVal = Number(targetEl.getAttribute("data-count-delay") || "0");
+                animateCounter(targetEl, delayVal);
+                obs.unobserve(targetEl);
+              }
+            }
+          },
+          { threshold: 0.25 }
+        );
+        for (var oIdx = 0; oIdx < counterEls.length; oIdx += 1) {
+          counterEls[oIdx].setAttribute("data-count-delay", String(counterDelays[oIdx]));
+          counterObserver.observe(counterEls[oIdx]);
+        }
+      } else {
+        for (var dDirect = 0; dDirect < counterEls.length; dDirect += 1) {
+          animateCounter(counterEls[dDirect], 0);
+        }
+      }
+    }
   } catch (err) {}
 })();
