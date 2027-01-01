@@ -726,6 +726,14 @@ a:hover {
   color: var(--ink-muted);
 }
 
+.stat-sub {
+  margin-top: 0.25rem;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  opacity: 0.82;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Sections & Page Hero */
 .section {
   padding-block: 3.75rem;

@@ -150,7 +150,8 @@
               <strong>Vesper Launcher</strong> opera esclusivamente in locale sul computer dell'utente finale:
             </p>
             <ul>
-              <li>Non invia credenziali EA/Steam, dati dell'account SWTOR né telemetria di gioco verso server esterni.</li>
+              <li>Non invia credenziali EA/Steam, dati dell'account SWTOR, indirizzi IP salvati, identificatori di dispositivo né telemetria di gioco verso server esterni.</li>
+              <li><strong>Contatore anonimo dei pacchetti applicati (disattivabile):</strong> al termine dell'installazione di un pacchetto, Vesper Launcher può inviare una singola richiesta HTTPS (<span class="mono">vesper-stats.dyl-server.dev</span>, infrastruttura Cloudflare Workers + D1) contenente esclusivamente il nome del gioco e il tipo di modulo applicato (<span class="mono">texts</span>, <span class="mono">loading_screens</span>, <span class="mono">videos</span>) per aggiornare i contatori pubblici aggregati. Il servizio non legge né salva indirizzi IP, cookie o ID macchina; la deduplica avviene solo in locale sul tuo PC e puoi disattivare il contatore in qualsiasi momento da <strong>Impostazioni → Configurazione avanzata</strong>.</li>
               <li>Opera in modalità <strong>append-only</strong> su <span class="mono">Assets/swtor_en-us_global_1.tor</span>, conservando il backup originale <span class="mono">en_original.tor.bak</span> e gli eventuali filmati originali di <span class="mono">Movies/en-us/</span>.</li>
               <li>Ogni pacchetto OTA scaricato da GitHub Releases è verificato con impronta <strong>SHA-256</strong> prima dell'applicazione.</li>
             </ul>
@@ -166,7 +167,7 @@
             </p>
             <ul>
               <li><strong>Hosting statico (GitHub Pages):</strong> le pagine sono erogate da infrastruttura statica GitHub Inc. / Fastly, che può conservare log tecnici temporanei di rete (IP, user-agent) ai soli fini di sicurezza e consegna del traffico.</li>
-              <li><strong>Richieste client-side:</strong> il browser carica i font da Google Fonts e legge l'API pubblica in sola lettura di <em>GitHub Releases</em> per mostrare il badge della versione testi più recente.</li>
+              <li><strong>Richieste client-side:</strong> il browser carica i font da Google Fonts e legge in sola lettura l'API pubblica di <em>GitHub Releases</em> (badge versione) e il micro-servizio aggregato <span class="mono">vesper-stats.dyl-server.dev</span> (contatori anonimi pacchetti scaricati).</li>
               <li><strong>Zero persistenza locale:</strong> nessun cookie o identificatore viene scritto nel browser da <span class="mono">swtoritalia.it</span>.</li>
             </ul>
           </article>
@@ -178,11 +179,11 @@
             </p>
             <ul>
               <li><strong>Download app Windows:</strong> <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store (Vesper Launcher)</a></li>
-              <li><strong>Segnalazioni bug o refusi:</strong> <a href="https://github.com/dylantorresin/vesper-swtor-launcher/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+              <li><strong>Community, Supporto &amp; Segnalazioni:</strong> <a href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Server Discord Community</a></li>
               <li><strong>Release &amp; Hash crittografici:</strong> <a href="https://github.com/dylantorresin/vesper-swtor-launcher/releases" target="_blank" rel="noopener noreferrer">Archivio Release GitHub</a></li>
             </ul>
             <p style="margin-top:0.75rem;">
-              Ultimo aggiornamento informativa: <strong>20 dicembre 2026</strong>.
+              Ultimo aggiornamento informativa: <strong>1° gennaio 2027</strong>.
             </p>
           </article>
         </div>

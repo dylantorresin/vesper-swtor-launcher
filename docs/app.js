@@ -477,6 +477,44 @@
           }
         })
         .catch(function () {});
+
+      // 7b. Live anonymous community stats (Cloudflare Worker + D1, zero PII)
+      var commNumEl = document.getElementById("live-community-installs");
+      var commLblEl = document.getElementById("live-community-label");
+      var commSubEl = document.getElementById("live-community-breakdown");
+      if (commNumEl) {
+        window
+          .fetch("https://vesper-stats.dyl-server.dev/api/v1/stats")
+          .then(function (res) {
+            return res.ok ? res.json() : null;
+          })
+          .then(function (data) {
+            var g = data && data.swtor;
+            if (!g || typeof g.unique_installs !== "number") return;
+            var fmtIt = function (n) {
+              return String(Math.round(Number(n) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+            };
+            commNumEl.setAttribute("data-count-to", String(g.unique_installs));
+            if (!commNumEl.classList.contains("is-counting")) {
+              commNumEl.textContent = fmtIt(g.unique_installs);
+            }
+            if (commLblEl) {
+              commLblEl.textContent =
+                "Installazioni uniche · " + fmtIt(g.total_downloads) + " pacchetti";
+            }
+            if (commSubEl && g.packages) {
+              var p = g.packages;
+              commSubEl.textContent =
+                "Testi " +
+                fmtIt(p.texts && p.texts.unique) +
+                " · Schermate " +
+                fmtIt(p.loading_screens && p.loading_screens.unique) +
+                " · Video " +
+                fmtIt(p.videos && p.videos.unique);
+            }
+          })
+          .catch(function () {});
+      }
     }
 
     // 8. Shared KPI / Stats count-up animations
@@ -511,6 +549,8 @@
         var startTs = null;
         el.classList.add("is-counting");
         var step = function (ts) {
+          var liveTarget = Number(el.getAttribute("data-count-to") || "0");
+          if (isFinite(liveTarget)) target = liveTarget;
           if (startTs === null) startTs = ts + wait;
           var elapsed = ts - startTs;
           if (elapsed < 0) {

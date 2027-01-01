@@ -9,6 +9,13 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
+### `v2.3.1` *(1° gennaio 2027 — in rilascio su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Home rinnovata & contatore community live (100% anonimo)**: rimossi i pulsanti ridondanti sulle card della Home per dare più respiro alle copertine (basta un clic sulla card per aprire LOTRO o SWTOR) e aggiunti i contatori aggregati live **Installazioni uniche** e **Pacchetti scaricati** (`Testi`, `Mappe`, `Schermate`, `Video`), senza raccolta di IP o dati personali e disattivabili in qualsiasi momento da *Impostazioni → Configurazione avanzata*.
+- **Restyling «Statistiche per nerd»**: nuove schede più leggibili e simpatiche per LOTRO e SWTOR con frasi a rotazione, **Parole tradotte** (milioni di parole con paragoni a tema) e stato dei pacchetti community.
+- **Memoria posizione multi-monitor**: il launcher ricorda l'ultimo monitor, la posizione e lo stato massimizzato della finestra alla riapertura (con ritorno automatico sul display principale se lo schermo secondario viene scollegato).
+- **Splash screen più godibile (`4 s`) & supporto su Discord**: durata dello splash *Hero Cruise* portata a `4,0 s` per leggere con calma le frasi d'avvio, e pulsante **`Segnala Problema`** collegato direttamente al server **Discord Community**.
+- **Area Traduttori (Glossario & QA)**: gli amministratori possono modificare, spostare di sezione (incluse *Nomi propri invariati* e *Traduzioni vietate*) ed eliminare direttamente le voci del Glossario; ripuliti i badge delle campagne di controllo qualità in **`QA Vesper`**.
+
 ### `v2.3.0` *(29 dicembre 2026 — live su Microsoft Store; distribuzione esclusiva MSIX)*
 - **Nuova schermata di avvio animata «Hero Cruise»**: finestra floating dedicata con Vesper nello spazio davanti alla Luna, tipografia `Exo 2`, 4 frasi divertenti casuali ad ogni avvio sincronizzate con il caricamento reale dell'app e pieno supporto *Movimento ridotto*.
 - **Fix installazione Mappe LOTRO su archivi frammentati**: risolto l'errore `Payload troncato ... letti 496 byte` durante l'applicazione o il backup delle mappe regionali sui client LOTRO aggiornati nel tempo con file `.dat` frammentati.
