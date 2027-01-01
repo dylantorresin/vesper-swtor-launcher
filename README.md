@@ -5,7 +5,7 @@ Repository pubblico **release-only** per la distribuzione OTA della traduzione i
 ## Release attiva: `texts-8.0c-r7` (**Update `8.0c` — Dual-Slot `M+F`**)
 
 - **Copertura testi**: **`742.808 / 773.376`** contesti base `M` + **`28.673`** slot femminili `F` (`0x46`/`0x51`) su `6.019` archivi `.stb` (**`0` `pending`**, glossario canonico **`v1.45`** con **`756`** voci — `552` tradotte + `204` nomi invariati — e **`32`** blocchi anti-regressione, allineamento maiuscole EN↔IT, **`Partner`**, **`Devastatore / Devastatrice`**, **`Servizi Segreti Imperiali`**, **`Camminatore`**, **`Squadra del Caos`**, **`Caccia Stellare Galattico`**).
-- **Pacchetto unico `M+F`**: `texts_it_8.0c_r7.db.zst` (`24.153.417` byte, `~23,0 MB`, retrocompatibile con `Vesper Launcher v2.0.6+`, consigliato **`v2.3.0`** con selettore esplicito **Maschile / Femminile**).
+- **Pacchetto unico `M+F`**: `texts_it_8.0c_r7.db.zst` (`24.153.417` byte, `~23,0 MB`, retrocompatibile con `Vesper Launcher v2.0.6+`, consigliato **`v2.3.1`** con selettore esplicito **Maschile / Femminile**).
 - **Modulo opzionale *Video intro di classe* (`v1`)**: **`8/8`** filmati introduttivi in italiano (`Bink`, `Movies/en-us/`), installabili opzionalmente con backup automatico degli originali EN e ripristino in 1 clic *(richiede **Vesper Launcher `v2.0.3+`**)*.
 - **Modulo opzionale *Schermata di caricamento* (`v3`)**: **`1/1`** schermata principale SWTOR `8.0` in italiano (`LoadingScreen.jpg`), installabile opzionalmente con backup automatico e ripristino in 1 clic *(richiede **Vesper Launcher `v2.0.7+`**)*.
 

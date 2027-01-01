@@ -467,7 +467,7 @@
           var textsMatch = /^texts-([0-9]+\.[0-9]+(?:\.[0-9]+)?[a-z]?)-r(\d+)$/i.exec(tag);
           if (textsMatch) {
             badge.textContent =
-              "Vesper Launcher v2.3.0 · Testi " +
+              "Vesper Launcher v2.3.1 · Testi " +
               textsMatch[1] +
               " r" +
               textsMatch[2] +
